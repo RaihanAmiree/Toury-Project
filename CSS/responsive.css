@@ -1,0 +1,484 @@
+@media (max-width: 1200px) {
+    .container {
+        width: 786px;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    h5 {
+        font-size: 15px;
+    }
+
+    h3 {
+        font-size: 36px;
+    }
+
+    .menu ul {
+        gap: 0px 40px;
+        font-size: 15px;
+    }
+
+    #section1 {
+        padding: 250px 0px 439px 0px;
+    }
+
+    .container h1 span {
+        font-size: 66px;
+    }
+
+    .section2 {
+        margin-top: 220px;
+        gap: 0px 50px;
+    }
+
+    .content2 h1 {
+        font-size: 40px;
+    }
+
+    .content2 h2 {
+        margin-top: 15px;
+    }
+
+    .content2 h5 {
+        margin-top: 65px;
+    }
+
+    #img2 {
+        width: 400px;
+    }
+
+    .anchor2 {
+        margin-top: 50px;
+        font-size: 15px;
+    }
+
+    .img {
+        padding: 450px 194px 33px 194px;
+    }
+
+    .img h1 {
+        font-size: 40px;
+    }
+
+    .images {
+        margin-top: 200px;
+    }
+
+    #i1,
+    #i2,
+    #i3 {
+        height: 350px;
+        width: 250px;
+    }
+
+    .id1t,
+    .id2t,
+    .id3t {
+        margin: 80px 51px 56px 50px;
+    }
+
+    .section5 {
+        margin-top: 230px;
+        gap: 0px 20px;
+    }
+
+    .content5 h1 {
+        font-size: 40px;
+        margin-top: 15px;
+    }
+
+    .content5 h2 {
+        font-size: 15px;
+        margin-top: 18px;
+    }
+
+    .content5 h5 {
+        margin-top: 65px;
+    }
+
+    #img5 {
+        width: 400px;
+        height: 600px;
+    }
+
+    .btn {
+        width: 175px;
+        height: 50px;
+        font-size: 15px;
+        line-height: 50px;
+    }
+
+    .rd {
+        font-size: 20px;
+    }
+
+    .maina {
+        font-size: 18px;
+    }
+
+    .forflex2 {
+        margin-top: 70px;
+    }
+
+    .forflex2 span {
+        margin-right: 0px;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        width: 680px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    h5 {
+        font-size: 14px;
+    }
+
+    .menu ul {
+        gap: 0px 30px;
+        font-size: 14px;
+    }
+
+    #section1 {
+        padding: 200px 0px 350px 0px;
+    }
+
+    .container h1 span {
+        font-size: 56px;
+    }
+
+    .section2 {
+        margin-top: 180px;
+        gap: 0px 40px;
+    }
+
+    .content2 h1 {
+        font-size: 36px;
+    }
+
+    .content2 h2 {
+        margin-top: 12px;
+    }
+
+    #img2 {
+        width: 350px;
+    }
+
+    .anchor2 {
+        margin-top: 40px;
+        font-size: 14px;
+    }
+
+    .img {
+        padding: 350px 120px 33px 120px;
+    }
+
+    .img h1 {
+        font-size: 36px;
+    }
+
+    .images {
+        margin-top: 160px;
+    }
+
+    #i1,
+    #i2,
+    #i3 {
+        height: 300px;
+        width: 200px;
+    }
+
+    .section5 {
+        margin-top: 200px;
+        gap: 0px 15px;
+    }
+
+    .content5 h1 {
+        font-size: 36px;
+    }
+
+    #img5 {
+        width: 350px;
+        height: 500px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 45px;
+        font-size: 14px;
+        line-height: 45px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h5 {
+        font-size: 10px;
+    }
+
+    .menu ul {
+        gap: 20px 20px;
+        font-size: 15px;
+    }
+
+    #section1 {
+        padding: 175px 0px 200px 0px;
+    }
+
+    .container h1 span {
+        font-size: 50px;
+    }
+
+    .section2 {
+        flex-direction: column;
+        margin-top: 120px;
+        gap: 0px;
+    }
+
+    .content2 h1 {
+        font-size: 28px;
+    }
+
+    #img2 {
+        width: 300px;
+        display: block;
+        margin: auto;
+    }
+
+    .img {
+        padding: 200px 20px 33px 20px;
+    }
+
+    .images {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #i1,
+    #i2,
+    #i3 {
+        height: 250px;
+        width: 200px;
+    }
+
+    .section5 {
+        flex-direction: column;
+        margin-top: 150px;
+        gap: 0px;
+    }
+
+    .content5 h1 {
+        font-size: 28px;
+    }
+
+    #img5 {
+        width: 300px;
+        display: block;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    .btn {
+        width: 120px;
+        height: 35px;
+        font-size: 12px;
+        line-height: 35px;
+    }
+
+    .id1t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id1t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id1t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .id2t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id2t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id2t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .id3t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id3t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id3t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .rd {
+        font-size: 20px;
+    }
+
+    .forflex2 {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h5 {
+        font-size: 10px;
+    }
+
+    .menu ul {
+        gap: 20px 20px;
+        font-size: 15px;
+        display: block;
+    }
+
+    #section1 {
+        padding: 175px 0px 200px 0px;
+    }
+
+    .container h1 span {
+        font-size: 36px;
+    }
+
+    .section2 {
+        flex-direction: column;
+        margin-top: 120px;
+        gap: 0px;
+    }
+
+    .content2 h1 {
+        font-size: 28px;
+    }
+
+    #img2 {
+        width: 300px;
+        display: block;
+        margin: auto;
+    }
+
+    .img {
+        padding: 200px 20px 33px 20px;
+    }
+
+    .images {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #i1,
+    #i2,
+    #i3 {
+        height: 250px;
+        width: 200px;
+    }
+
+    .section5 {
+        flex-direction: column;
+        margin-top: 150px;
+        gap: 0px;
+    }
+
+    .content5 h1 {
+        font-size: 28px;
+    }
+
+    #img5 {
+        width: 300px;
+        display: block;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    .btn {
+        width: 120px;
+        height: 35px;
+        font-size: 12px;
+        line-height: 35px;
+    }
+
+    .id1t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id1t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id1t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .id2t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id2t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id2t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .id3t .anchor2 {
+        margin-top: 20px;
+    }
+
+    .id3t h2 {
+        margin-top: 39px;
+        font-size: 12px;
+    }
+
+    .id3t {
+        margin: 10px 51px 56px 50px;
+    }
+
+    .rd {
+        font-size: 20px;
+    }
+
+    .forflex2 {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
